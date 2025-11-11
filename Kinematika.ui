@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>570</width>
+    <height>251</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>570</width>
+    <height>251</height>
+   </size>
+  </property>
+  <property name="font">
+   <font>
+    <pointsize>12</pointsize>
+    <weight>75</weight>
+    <bold>true</bold>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>Кинематика: Первая страница</string>
+  </property>
+  <property name="windowIcon">
+   <iconset>
+    <normaloff>Иконка (1).ico</normaloff>Иконка (1).ico</iconset>
+  </property>
+  <property name="windowOpacity">
+   <double>1.000000000000000</double>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: qlineargradient(spread:pad, x1:0.443, y1:0, x2:1, y2:0, stop:0.346591 rgba(254, 107, 0, 255), stop:1 rgba(255, 255, 255, 255));
+background-color: rgb(254, 107, 0,160);
+border-radius: 45;
+</string>
+  </property>
+  <property name="unifiedTitleAndToolBarOnMac">
+   <bool>false</bool>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QPushButton" name="but5">
+    <property name="geometry">
+     <rect>
+      <x>214</x>
+      <y>150</y>
+      <width>141</width>
+      <height>71</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>10</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="mouseTracking">
+     <bool>true</bool>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: qlineargradient(spread:pad, x1:0.568, y1:0.681818, x2:1, y2:1, stop:0 rgba(230, 172, 22, 241), stop:1 rgba(255, 255, 255, 255));
+border-radius: 13;</string>
+    </property>
+    <property name="text">
+     <string>Свободное падение
+ по вертикали</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="but2">
+    <property name="geometry">
+     <rect>
+      <x>214</x>
+      <y>50</y>
+      <width>141</width>
+      <height>71</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>10</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: qlineargradient(spread:pad, x1:0.568, y1:0.681818, x2:1, y2:1, stop:0 rgba(230, 172, 22, 241), stop:1 rgba(255, 255, 255, 255));
+border-radius: 13;</string>
+    </property>
+    <property name="text">
+     <string>Путь и 
+перемещение</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="but1">
+    <property name="geometry">
+     <rect>
+      <x>45</x>
+      <y>50</y>
+      <width>141</width>
+      <height>71</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>10</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: qlineargradient(spread:pad, x1:0.568, y1:0.681818, x2:1, y2:1, stop:0 rgba(230, 172, 22, 241), stop:1 rgba(255, 255, 255, 255));
+border-radius: 13;</string>
+    </property>
+    <property name="text">
+     <string>Система СИ</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="but6">
+    <property name="geometry">
+     <rect>
+      <x>383</x>
+      <y>150</y>
+      <width>141</width>
+      <height>71</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>10</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: qlineargradient(spread:pad, x1:0.568, y1:0.681818, x2:1, y2:1, stop:0 rgba(230, 172, 22, 241), stop:1 rgba(255, 255, 255, 255));
+border-radius: 13;</string>
+    </property>
+    <property name="text">
+     <string>Горизонтальный 
+бросок</string>
+    </property>
+    <property name="autoDefault">
+     <bool>true</bool>
+    </property>
+    <property name="default">
+     <bool>true</bool>
+    </property>
+    <property name="flat">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="but3">
+    <property name="geometry">
+     <rect>
+      <x>383</x>
+      <y>50</y>
+      <width>141</width>
+      <height>71</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>10</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: qlineargradient(spread:pad, x1:0.568, y1:0.681818, x2:1, y2:1, stop:0 rgba(230, 172, 22, 241), stop:1 rgba(255, 255, 255, 255));
+border-radius: 13;</string>
+    </property>
+    <property name="text">
+     <string>Средняя скорость</string>
+    </property>
+    <property name="autoDefault">
+     <bool>true</bool>
+    </property>
+    <property name="default">
+     <bool>true</bool>
+    </property>
+    <property name="flat">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="but2_2">
+    <property name="geometry">
+     <rect>
+      <x>45</x>
+      <y>150</y>
+      <width>141</width>
+      <height>71</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>10</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: qlineargradient(spread:pad, x1:0.568, y1:0.681818, x2:1, y2:1, stop:0 rgba(230, 172, 22, 241), stop:1 rgba(255, 255, 255, 255));
+border-radius: 13;</string>
+    </property>
+    <property name="text">
+     <string>РПД</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_1">
+    <property name="geometry">
+     <rect>
+      <x>445</x>
+      <y>17</y>
+      <width>75</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>8</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(143, 216, 255);
+border-radius: 5;
+</string>
+    </property>
+    <property name="text">
+     <string>Справка</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="next">
+    <property name="geometry">
+     <rect>
+      <x>530</x>
+      <y>120</y>
+      <width>31</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>14</pointsize>
+      <weight>50</weight>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(143, 216, 255);
+border-radius: 10;
+</string>
+    </property>
+    <property name="text">
+     <string> &gt;</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_2">
+    <property name="geometry">
+     <rect>
+      <x>48</x>
+      <y>17</y>
+      <width>81</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>8</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(143, 216, 255);
+border-radius: 5;</string>
+    </property>
+    <property name="text">
+     <string>Вернуться</string>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

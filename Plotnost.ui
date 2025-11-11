@@ -1,0 +1,1114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>700</width>
+    <height>970</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>700</width>
+    <height>970</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>700</width>
+    <height>970</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Плотности веществ</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: qlineargradient(spread:pad, x1:0.443, y1:0, x2:1, y2:0, stop:0.346591 rgba(254, 107, 0, 255), stop:1 rgba(255, 255, 255, 255));
+background-color: rgb(254, 107, 0,160);
+border-radius: 45;
+</string>
+  </property>
+  <widget class="QPushButton" name="btn_2">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>20</y>
+     <width>81</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(143, 216, 255);
+border-radius: 5;</string>
+   </property>
+   <property name="text">
+    <string>Вернуться</string>
+   </property>
+  </widget>
+  <widget class="QTextBrowser" name="textBrowser">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>50</y>
+     <width>661</width>
+     <height>891</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(255, 180, 107);
+font: 75 11pt &quot;MS Shell Dlg 2&quot;;
+border-radius: 15;</string>
+   </property>
+  </widget>
+  <widget class="QTableWidget" name="tableWidget_2">
+   <property name="geometry">
+    <rect>
+     <x>35</x>
+     <y>630</y>
+     <width>631</width>
+     <height>271</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(255, 255, 255);
+border-radius: 0;</string>
+   </property>
+   <row>
+    <property name="text">
+     <string>Руть</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Серная кислота</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Мёд</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Вода морская</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Молоко цельное</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Вода читая</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Масло подсолнечное</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Масло машиное</string>
+    </property>
+   </row>
+   <column>
+    <property name="text">
+     <string>ρ, кг/м^3</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>ρ, г/cм^3</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Жидкость</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>ρ, кг/м^3</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>ρ ,г/cм^3</string>
+    </property>
+   </column>
+   <item row="0" column="0">
+    <property name="text">
+     <string>13 600</string>
+    </property>
+   </item>
+   <item row="0" column="1">
+    <property name="text">
+     <string>13,60</string>
+    </property>
+   </item>
+   <item row="0" column="2">
+    <property name="text">
+     <string>Керосин</string>
+    </property>
+   </item>
+   <item row="0" column="3">
+    <property name="text">
+     <string>800</string>
+    </property>
+   </item>
+   <item row="0" column="4">
+    <property name="text">
+     <string>0,80</string>
+    </property>
+   </item>
+   <item row="1" column="0">
+    <property name="text">
+     <string>1 800</string>
+    </property>
+   </item>
+   <item row="1" column="1">
+    <property name="text">
+     <string>1,80</string>
+    </property>
+   </item>
+   <item row="1" column="2">
+    <property name="text">
+     <string>Спирт</string>
+    </property>
+   </item>
+   <item row="1" column="3">
+    <property name="text">
+     <string>800</string>
+    </property>
+   </item>
+   <item row="1" column="4">
+    <property name="text">
+     <string>0,80</string>
+    </property>
+   </item>
+   <item row="2" column="0">
+    <property name="text">
+     <string>1 350</string>
+    </property>
+   </item>
+   <item row="2" column="1">
+    <property name="text">
+     <string>1,35</string>
+    </property>
+   </item>
+   <item row="2" column="2">
+    <property name="text">
+     <string>Нефть</string>
+    </property>
+   </item>
+   <item row="2" column="3">
+    <property name="text">
+     <string>800</string>
+    </property>
+   </item>
+   <item row="2" column="4">
+    <property name="text">
+     <string>0,80</string>
+    </property>
+   </item>
+   <item row="3" column="0">
+    <property name="text">
+     <string>1 030</string>
+    </property>
+   </item>
+   <item row="3" column="1">
+    <property name="text">
+     <string>1,03</string>
+    </property>
+   </item>
+   <item row="3" column="2">
+    <property name="text">
+     <string>Ацетон</string>
+    </property>
+   </item>
+   <item row="3" column="3">
+    <property name="text">
+     <string>790</string>
+    </property>
+   </item>
+   <item row="3" column="4">
+    <property name="text">
+     <string>0,79</string>
+    </property>
+   </item>
+   <item row="4" column="0">
+    <property name="text">
+     <string>1 030</string>
+    </property>
+   </item>
+   <item row="4" column="1">
+    <property name="text">
+     <string>1,03</string>
+    </property>
+   </item>
+   <item row="4" column="2">
+    <property name="text">
+     <string>Эфир</string>
+    </property>
+   </item>
+   <item row="4" column="3">
+    <property name="text">
+     <string>710</string>
+    </property>
+   </item>
+   <item row="4" column="4">
+    <property name="text">
+     <string>0,71</string>
+    </property>
+   </item>
+   <item row="5" column="0">
+    <property name="text">
+     <string>1000</string>
+    </property>
+   </item>
+   <item row="5" column="1">
+    <property name="text">
+     <string>1,00</string>
+    </property>
+   </item>
+   <item row="5" column="2">
+    <property name="text">
+     <string>Бензин</string>
+    </property>
+   </item>
+   <item row="5" column="3">
+    <property name="text">
+     <string>710</string>
+    </property>
+   </item>
+   <item row="5" column="4">
+    <property name="text">
+     <string>0,71</string>
+    </property>
+   </item>
+   <item row="6" column="0">
+    <property name="text">
+     <string>930</string>
+    </property>
+   </item>
+   <item row="6" column="1">
+    <property name="text">
+     <string>0,93</string>
+    </property>
+   </item>
+   <item row="6" column="2">
+    <property name="text">
+     <string>Жидкое олово
+(при t = 400ºC)</string>
+    </property>
+   </item>
+   <item row="6" column="3">
+    <property name="text">
+     <string>6 800</string>
+    </property>
+   </item>
+   <item row="6" column="4">
+    <property name="text">
+     <string>6,80</string>
+    </property>
+   </item>
+   <item row="7" column="0">
+    <property name="text">
+     <string>900</string>
+    </property>
+   </item>
+   <item row="7" column="1">
+    <property name="text">
+     <string>0,90</string>
+    </property>
+   </item>
+   <item row="7" column="2">
+    <property name="text">
+     <string>Жидкий воздух
+(при t = -194ºC)</string>
+    </property>
+   </item>
+   <item row="7" column="3">
+    <property name="text">
+     <string>860</string>
+    </property>
+   </item>
+   <item row="7" column="4">
+    <property name="text">
+     <string>0,86</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QTableWidget" name="tableWidget">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>120</y>
+     <width>591</width>
+     <height>191</height>
+    </rect>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>99999</width>
+     <height>16777215</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(255, 255, 255);
+border-radius: 0;</string>
+   </property>
+   <row>
+    <property name="text">
+     <string>Осмий</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Иридий</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Платина</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Золото</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Свинец</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Серебро</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Медь</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Латунь</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Сталь</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Олово</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Цинк</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Чугун</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Корунд</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Алюминий</string>
+    </property>
+   </row>
+   <column>
+    <property name="text">
+     <string>ρ, кг/м^3</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>ρ, г/cм^3</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Твердое тело</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>ρ, кг/м^3</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>ρ ,г/cм^3</string>
+    </property>
+   </column>
+   <item row="0" column="0">
+    <property name="text">
+     <string>22 600</string>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>9</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+   </item>
+   <item row="0" column="1">
+    <property name="text">
+     <string>22,6</string>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>9</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+   </item>
+   <item row="0" column="2">
+    <property name="text">
+     <string>Мрамор</string>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>9</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+   </item>
+   <item row="0" column="3">
+    <property name="text">
+     <string>2700</string>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>9</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+   </item>
+   <item row="0" column="4">
+    <property name="text">
+     <string>2,7</string>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>9</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+   </item>
+   <item row="1" column="0">
+    <property name="text">
+     <string>22 400</string>
+    </property>
+   </item>
+   <item row="1" column="1">
+    <property name="text">
+     <string>22,4</string>
+    </property>
+   </item>
+   <item row="1" column="2">
+    <property name="text">
+     <string>Стекло оконное</string>
+    </property>
+   </item>
+   <item row="1" column="3">
+    <property name="text">
+     <string>2 500</string>
+    </property>
+   </item>
+   <item row="1" column="4">
+    <property name="text">
+     <string>2,5</string>
+    </property>
+   </item>
+   <item row="2" column="0">
+    <property name="text">
+     <string>21 500</string>
+    </property>
+   </item>
+   <item row="2" column="1">
+    <property name="text">
+     <string>21,5</string>
+    </property>
+   </item>
+   <item row="2" column="2">
+    <property name="text">
+     <string>Фарфор</string>
+    </property>
+   </item>
+   <item row="2" column="3">
+    <property name="text">
+     <string>2 300</string>
+    </property>
+   </item>
+   <item row="2" column="4">
+    <property name="text">
+     <string>2,3</string>
+    </property>
+   </item>
+   <item row="3" column="0">
+    <property name="text">
+     <string>19 300</string>
+    </property>
+   </item>
+   <item row="3" column="1">
+    <property name="text">
+     <string>19,3</string>
+    </property>
+   </item>
+   <item row="3" column="2">
+    <property name="text">
+     <string>Бетон</string>
+    </property>
+   </item>
+   <item row="3" column="3">
+    <property name="text">
+     <string>2 300</string>
+    </property>
+   </item>
+   <item row="3" column="4">
+    <property name="text">
+     <string>2,3</string>
+    </property>
+   </item>
+   <item row="4" column="0">
+    <property name="text">
+     <string>11 300</string>
+    </property>
+   </item>
+   <item row="4" column="1">
+    <property name="text">
+     <string>11,3</string>
+    </property>
+   </item>
+   <item row="4" column="2">
+    <property name="text">
+     <string>Кирпич</string>
+    </property>
+   </item>
+   <item row="4" column="3">
+    <property name="text">
+     <string>1 800</string>
+    </property>
+   </item>
+   <item row="4" column="4">
+    <property name="text">
+     <string>1,8</string>
+    </property>
+   </item>
+   <item row="5" column="0">
+    <property name="text">
+     <string>10 500</string>
+    </property>
+   </item>
+   <item row="5" column="1">
+    <property name="text">
+     <string>10,5</string>
+    </property>
+   </item>
+   <item row="5" column="2">
+    <property name="text">
+     <string>Сахар-рафинад</string>
+    </property>
+   </item>
+   <item row="5" column="3">
+    <property name="text">
+     <string>1 600</string>
+    </property>
+   </item>
+   <item row="5" column="4">
+    <property name="text">
+     <string>1,6</string>
+    </property>
+   </item>
+   <item row="6" column="0">
+    <property name="text">
+     <string>8 900</string>
+    </property>
+   </item>
+   <item row="6" column="1">
+    <property name="text">
+     <string>8,9</string>
+    </property>
+   </item>
+   <item row="6" column="2">
+    <property name="text">
+     <string>Оргстекло</string>
+    </property>
+   </item>
+   <item row="6" column="3">
+    <property name="text">
+     <string>1 200</string>
+    </property>
+   </item>
+   <item row="6" column="4">
+    <property name="text">
+     <string>1,2</string>
+    </property>
+   </item>
+   <item row="7" column="0">
+    <property name="text">
+     <string>8 500</string>
+    </property>
+   </item>
+   <item row="7" column="1">
+    <property name="text">
+     <string>8,5</string>
+    </property>
+   </item>
+   <item row="7" column="2">
+    <property name="text">
+     <string>Капрон</string>
+    </property>
+   </item>
+   <item row="7" column="3">
+    <property name="text">
+     <string>1 100</string>
+    </property>
+   </item>
+   <item row="7" column="4">
+    <property name="text">
+     <string>1,1</string>
+    </property>
+   </item>
+   <item row="8" column="0">
+    <property name="text">
+     <string>7 800</string>
+    </property>
+   </item>
+   <item row="8" column="1">
+    <property name="text">
+     <string>7,8</string>
+    </property>
+   </item>
+   <item row="8" column="2">
+    <property name="text">
+     <string>Полиэтилен</string>
+    </property>
+   </item>
+   <item row="8" column="3">
+    <property name="text">
+     <string>920</string>
+    </property>
+   </item>
+   <item row="8" column="4">
+    <property name="text">
+     <string>0,92</string>
+    </property>
+   </item>
+   <item row="9" column="0">
+    <property name="text">
+     <string>7 300</string>
+    </property>
+   </item>
+   <item row="9" column="1">
+    <property name="text">
+     <string>7,3</string>
+    </property>
+   </item>
+   <item row="9" column="2">
+    <property name="text">
+     <string>Парафин</string>
+    </property>
+   </item>
+   <item row="9" column="3">
+    <property name="text">
+     <string>900</string>
+    </property>
+   </item>
+   <item row="9" column="4">
+    <property name="text">
+     <string>0,90</string>
+    </property>
+   </item>
+   <item row="10" column="0">
+    <property name="text">
+     <string>7 100</string>
+    </property>
+   </item>
+   <item row="10" column="1">
+    <property name="text">
+     <string>7,1</string>
+    </property>
+   </item>
+   <item row="10" column="2">
+    <property name="text">
+     <string>Лёд</string>
+    </property>
+   </item>
+   <item row="10" column="3">
+    <property name="text">
+     <string>900</string>
+    </property>
+   </item>
+   <item row="10" column="4">
+    <property name="text">
+     <string>0,90</string>
+    </property>
+   </item>
+   <item row="11" column="0">
+    <property name="text">
+     <string>7 000</string>
+    </property>
+   </item>
+   <item row="11" column="1">
+    <property name="text">
+     <string>7,0</string>
+    </property>
+   </item>
+   <item row="11" column="2">
+    <property name="text">
+     <string>Дуб (сухой)</string>
+    </property>
+   </item>
+   <item row="11" column="3">
+    <property name="text">
+     <string>700</string>
+    </property>
+   </item>
+   <item row="11" column="4">
+    <property name="text">
+     <string>0,70</string>
+    </property>
+   </item>
+   <item row="12" column="0">
+    <property name="text">
+     <string>4 000</string>
+    </property>
+   </item>
+   <item row="12" column="1">
+    <property name="text">
+     <string>4,0</string>
+    </property>
+   </item>
+   <item row="12" column="2">
+    <property name="text">
+     <string>Сосна (сухая)</string>
+    </property>
+   </item>
+   <item row="12" column="3">
+    <property name="text">
+     <string>400</string>
+    </property>
+   </item>
+   <item row="12" column="4">
+    <property name="text">
+     <string>0,40</string>
+    </property>
+   </item>
+   <item row="13" column="0">
+    <property name="text">
+     <string>2 700</string>
+    </property>
+   </item>
+   <item row="13" column="1">
+    <property name="text">
+     <string>2,7</string>
+    </property>
+   </item>
+   <item row="13" column="2">
+    <property name="text">
+     <string>Пробка</string>
+    </property>
+   </item>
+   <item row="13" column="3">
+    <property name="text">
+     <string>240</string>
+    </property>
+   </item>
+   <item row="13" column="4">
+    <property name="text">
+     <string>0,24</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QTableWidget" name="tableWidget_3">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>380</y>
+     <width>601</width>
+     <height>181</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(255, 255, 255);
+border-radius: 0;</string>
+   </property>
+   <row>
+    <property name="text">
+     <string>Хлор</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Оксид углерода</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Кислород</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Воздух</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Азот</string>
+    </property>
+   </row>
+   <column>
+    <property name="text">
+     <string>ρ, кг/м^3</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>ρ, г/cм^3</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Газ</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>ρ, кг/м^3</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>ρ ,г/cм^3</string>
+    </property>
+   </column>
+   <item row="0" column="0">
+    <property name="text">
+     <string>3,210</string>
+    </property>
+   </item>
+   <item row="0" column="1">
+    <property name="text">
+     <string>0,00321</string>
+    </property>
+   </item>
+   <item row="0" column="2">
+    <property name="text">
+     <string>Оксид углерода (II)
+(угарный газ)</string>
+    </property>
+   </item>
+   <item row="0" column="3">
+    <property name="text">
+     <string>1,250</string>
+    </property>
+   </item>
+   <item row="0" column="4">
+    <property name="text">
+     <string>0,00125</string>
+    </property>
+   </item>
+   <item row="1" column="0">
+    <property name="text">
+     <string>1,980</string>
+    </property>
+   </item>
+   <item row="1" column="1">
+    <property name="text">
+     <string>0,00198</string>
+    </property>
+   </item>
+   <item row="1" column="2">
+    <property name="text">
+     <string>Природный газ</string>
+    </property>
+   </item>
+   <item row="1" column="3">
+    <property name="text">
+     <string>0,800</string>
+    </property>
+   </item>
+   <item row="1" column="4">
+    <property name="text">
+     <string>0,0008</string>
+    </property>
+   </item>
+   <item row="2" column="0">
+    <property name="text">
+     <string>1,430</string>
+    </property>
+   </item>
+   <item row="2" column="1">
+    <property name="text">
+     <string>0,00143</string>
+    </property>
+   </item>
+   <item row="2" column="2">
+    <property name="text">
+     <string>Водяной пар (при
+t = 100ºC)</string>
+    </property>
+   </item>
+   <item row="2" column="3">
+    <property name="text">
+     <string>0,590</string>
+    </property>
+   </item>
+   <item row="2" column="4">
+    <property name="text">
+     <string>0,00059</string>
+    </property>
+   </item>
+   <item row="3" column="0">
+    <property name="text">
+     <string>1,290</string>
+    </property>
+   </item>
+   <item row="3" column="1">
+    <property name="text">
+     <string>0,00129</string>
+    </property>
+   </item>
+   <item row="3" column="2">
+    <property name="text">
+     <string>Гелий</string>
+    </property>
+   </item>
+   <item row="3" column="3">
+    <property name="text">
+     <string>0,180</string>
+    </property>
+   </item>
+   <item row="3" column="4">
+    <property name="text">
+     <string>0,00018</string>
+    </property>
+   </item>
+   <item row="4" column="0">
+    <property name="text">
+     <string>1,250</string>
+    </property>
+   </item>
+   <item row="4" column="1">
+    <property name="text">
+     <string>0,00125</string>
+    </property>
+   </item>
+   <item row="4" column="2">
+    <property name="text">
+     <string>Водород</string>
+    </property>
+   </item>
+   <item row="4" column="3">
+    <property name="text">
+     <string>0,090</string>
+    </property>
+   </item>
+   <item row="4" column="4">
+    <property name="text">
+     <string>0,00009</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QTextBrowser" name="textBrowser_2">
+   <property name="geometry">
+    <rect>
+     <x>240</x>
+     <y>70</y>
+     <width>241</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(255, 180, 107);
+font: 75 11pt &quot;MS Shell Dlg 2&quot;;
+border-radius: 15;</string>
+   </property>
+   <property name="html">
+    <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'MS Shell Dlg 2'; font-size:11pt; font-weight:72; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Плотности твердых тел&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+   </property>
+  </widget>
+  <widget class="QTextBrowser" name="textBrowser_3">
+   <property name="geometry">
+    <rect>
+     <x>250</x>
+     <y>330</y>
+     <width>221</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(255, 180, 107);
+font: 75 11pt &quot;MS Shell Dlg 2&quot;;
+border-radius: 15;</string>
+   </property>
+   <property name="html">
+    <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'MS Shell Dlg 2'; font-size:11pt; font-weight:72; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Плотности жидкостей&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+   </property>
+  </widget>
+  <widget class="QTextBrowser" name="textBrowser_4">
+   <property name="geometry">
+    <rect>
+     <x>280</x>
+     <y>580</y>
+     <width>171</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(255, 180, 107);
+font: 75 11pt &quot;MS Shell Dlg 2&quot;;
+border-radius: 15;</string>
+   </property>
+   <property name="html">
+    <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'MS Shell Dlg 2'; font-size:11pt; font-weight:72; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Плотности газов&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
